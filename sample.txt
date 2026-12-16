@@ -1,0 +1,10 @@
+print("Hello!")
+print("1", "2", "3",
+	'I am not encrypted because I am not in quotations!'
+)
+
+local newPrint = getfenv()["print"]
+
+if false or "123" == tostring(123) then
+	print("Wait a minute 123 == 123 that's crazy!")
+end
