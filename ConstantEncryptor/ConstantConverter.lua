@@ -1,4 +1,7 @@
 -- this is written in actual lua b/c visual studio blah blah blah
+-- this was organized in such a fashion that you should run visual studio code and have the lua extension installed and then build the lua file!
+-- converted.txt is a required file if you do not have it this will error
+-- sample.txt is just to show what the output looks like
 
 local orglen = nil;
 local unpack = table.unpack or unpack
